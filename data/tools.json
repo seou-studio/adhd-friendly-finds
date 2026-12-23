@@ -1,7 +1,7 @@
 {
   "site": "ADHD-Friendly Finds",
   "tagline": "ADHD-friendly tools, planners & printables that fit your day",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "disclosure": "Some links may be affiliate links and will always be labelled 'Affiliate link'. Featured and Spotlight are paid placements and are labelled 'Featured (paid placement)' — payment never changes rankings or editorial review. Our own products are labelled 'House pick · Our own product'. Verified dates mean the link and price were checked on that date, not that we guarantee the product.",
   "contact_email": "seou0587@gmail.com",
   "featured_pricing": {
@@ -236,21 +236,21 @@
       "format": "app",
       "platforms": ["mac"],
       "price": { "text": "Free to use. Pro: $4.99/month, $39.99/year or $99 lifetime (7-day Pro trial, no card; 30-day money-back guarantee). Requires macOS 14 or later.", "band": "subscription", "free_tier": true, "last_checked": "2026-12-22" },
-      "url": "https://focusmo.app/",
+      "url": "https://focusmo.app/?atp=L2l3Jj",
       "affiliate": {
         "url": "https://focusmo.app/affiliate",
         "commission": "30% on every sale, including subscription renewals. 30-day cookie. Monthly payouts via PayPal or bank transfer, no minimum payout.",
         "cookie": "30 days",
-        "status": "available",
+        "status": "active",
         "source": "https://focusmo.app/affiliate",
-        "active_on_link": false
+        "active_on_link": true
       },
       "tier": "free",
       "paid_placement": false,
       "featured_until": null,
       "disclosure": null,
       "added": "2026-12-22",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "source_urls": ["https://focusmo.app/", "https://focusmo.app/pricing", "https://focusmo.app/affiliate"],
       "verified": { "link": true, "price": true, "platforms": true }
     },
