@@ -1,0 +1,5 @@
+# ADHD-Friendly Finds
+User-agent: *
+Allow: /
+
+Sitemap: https://seou-studio.github.io/adhd-friendly-finds/sitemap.xml

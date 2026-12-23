@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADHD-Friendly Tools, Planners &amp; Printables (2026) — ADHD-Friendly Finds</title>
+  <meta name="description" content="A calm, filterable directory of ADHD-friendly tools, planners and printables — sorted by what's hard today: task initiation, time blindness, routines, focus, body doubling and more. Free / under $10 filter.">
+  <meta name="theme-color" content="#f6f1e8">
+  <meta property="og:title" content="ADHD-Friendly Finds — tools, planners &amp; printables that fit your day">
+  <meta property="og:description" content="Filter by what's hard today: task initiation, time blindness, routines, focus, body doubling. Free and under $10 options marked.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c8f6e'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23faf6ef' stroke-width='3' stroke-dasharray='38 12'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ADHD-Friendly Finds",
+    "description": "A calm, filterable directory of ADHD-friendly tools, planners and printables sorted by need.",
+    "inLanguage": "en"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#find">Skip to the list</a>
+
+  <div class="notice-bar" role="note">
+    For informational purposes only — not medical advice. We don't list supplements, cures or anything claiming to diagnose or treat ADHD.
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="ADHD-Friendly Finds, home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">ADHD-Friendly Finds</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#find">Find tools</a>
+        <a href="#how">How this works</a>
+        <a href="#submit">Submit</a>
+        <a href="#disclosure">Disclosure</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="eyebrow">A calm directory of ADHD-friendly tools, planners &amp; printables</p>
+      <h1 id="hero-title">Tools, planners &amp; printables that fit your day</h1>
+      <p class="hero-sub">Filter by what's hard <em>today</em> — starting tasks, sensing time, remembering, routines, focus, body doubling. Choose an easy day or a hard one; the list follows you.</p>
+
+      <form class="search-form" role="search" id="searchForm" autocomplete="off">
+        <label class="visually-hidden" for="search">Search tools, planners and printables</label>
+        <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="m14 14 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="search" name="q" type="search" placeholder="Search planners, timers, apps…" inputmode="search">
+        <button type="button" class="search-clear" id="searchClear" hidden aria-label="Clear search">×</button>
+      </form>
+
+      <div class="quick-chips" id="quickChips" aria-label="Quick filters">
+        <span class="quick-label">Start here:</span>
+        <button type="button" class="chip quick" data-quick="cannot-start">Can't start tasks</button>
+        <button type="button" class="chip quick" data-quick="time-blindness">Time blindness</button>
+        <button type="button" class="chip quick" data-quick="routines">Routines</button>
+        <button type="button" class="chip quick" data-quick="body-doubling">Body doubling</button>
+        <button type="button" class="chip quick" data-quick="budget">Free &amp; under $10</button>
+        <button type="button" class="chip quick" data-quick="printable">Printables first</button>
+      </div>
+      <p class="hero-meta" id="heroMeta">Loading the list…</p>
+    </section>
+
+    <!-- PAID PLACEMENTS: always labelled. Empty until a paid placement goes live. -->
+    <section class="wrap strip" id="featuredStrip" aria-labelledby="featured-title" hidden>
+      <div class="strip-head">
+        <h2 id="featured-title">Featured <span class="badge badge-featured">Featured (paid placement)</span></h2>
+        <p class="strip-note">Paid placements are always labelled. Payment never changes rankings or editorial review.</p>
+      </div>
+      <div class="card-grid" id="featuredList"></div>
+    </section>
+
+    <!-- HOUSE PICKS: our own products, separated from the editorial list. -->
+    <section class="wrap strip" id="houseStrip" aria-labelledby="house-title" hidden>
+      <div class="strip-head">
+        <h2 id="house-title">House picks <span class="badge badge-house">House pick · Our own product</span></h2>
+        <p class="strip-note">We made these ourselves, so they're kept apart from the independent listings below. We still think they're a good place to start — and they're labelled, not ranked in.</p>
+      </div>
+      <div class="card-grid card-grid-house" id="houseList"></div>
+    </section>
+
+    <section class="wrap find" id="find" aria-labelledby="find-title">
+      <div class="section-head">
+        <h2 id="find-title">Find a tool by what's hard today</h2>
+        <p class="section-sub">Every listing here is independent (not paid) and was checked on the date shown on the card. Filter as much or as little as you like.</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <div class="filter-bar-top">
+          <button type="button" class="filter-toggle" id="filterToggle" aria-expanded="true" aria-controls="filterPanel">
+            <span>Filters</span>
+            <span class="filter-count" id="filterCount" hidden></span>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="sort-wrap">
+            <label for="sort">Sort</label>
+            <select id="sort">
+              <option value="featured">Editor's order</option>
+              <option value="newest">Newest</option>
+              <option value="az">A–Z</option>
+              <option value="price">Price: low to high</option>
+            </select>
+          </div>
+          <button type="button" class="reset-btn" id="resetFilters" hidden>Clear all filters</button>
+        </div>
+
+        <div class="filter-panel" id="filterPanel">
+          <fieldset class="filter-group" data-group="need">
+            <legend>What's hard today?</legend>
+            <div class="chips" id="needChips"></div>
+          </fieldset>
+          <fieldset class="filter-group" data-group="format">
+            <legend>Format</legend>
+            <div class="chips" id="formatChips"></div>
+          </fieldset>
+          <fieldset class="filter-group" data-group="price">
+            <legend>Price</legend>
+            <div class="chips" id="priceChips"></div>
+          </fieldset>
+          <fieldset class="filter-group filter-group-platform" data-group="platform">
+            <legend>Works on</legend>
+            <div class="chips" id="platformChips"></div>
+          </fieldset>
+        </div>
+      </div>
+
+      <p class="result-line" id="resultLine" role="status" aria-live="polite">Loading…</p>
+
+      <div class="card-grid" id="cardGrid" aria-live="polite"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <h3>No tool matches yet.</h3>
+        <p>Try removing one filter, or start with <button type="button" class="link-btn" id="emptyBudget">Free &amp; under $10</button>.</p>
+        <p class="empty-sub">Know one that fits? <a href="#submit">Suggest it for a free listing</a> — we review every submission.</p>
+      </div>
+    </section>
+
+    <section class="wrap how" id="how" aria-labelledby="how-title">
+      <h2 id="how-title">How this list works</h2>
+      <div class="how-grid">
+        <article class="how-card">
+          <h3><span class="how-num">1</span> Independent listings are free</h3>
+          <p>Anyone can suggest a tool, planner or printable for free. We check that the link and price match the public page, that it doesn't claim to diagnose, treat or cure ADHD, and that it fits a real "what's hard today" need. Payment never decides whether something is listed.</p>
+        </article>
+        <article class="how-card">
+          <h3><span class="how-num">2</span> Paid placements are labelled, always</h3>
+          <p><strong>Featured (paid placement)</strong> and <strong>Spotlight (paid placement)</strong> sit in their own strip at the top and carry a label on the card. Payment never changes rankings or editorial review, and paying never removes or demotes another listing.</p>
+        </article>
+        <article class="how-card">
+          <h3><span class="how-num">3</span> Affiliate links are labelled too</h3>
+          <p>If we ever earn a commission on a link, the card says <strong>Affiliate link</strong>. Some tools below have affiliate programs we've confirmed (we show the program name on the card); until we join one, their links are plain, non-affiliate links and we earn nothing from them.</p>
+        </article>
+        <article class="how-card">
+          <h3><span class="how-num">4</span> What "Verified" means</h3>
+          <p>A date like <em>Verified 2026-12-22</em> means the link and price were checked on that date — not a quality guarantee and not a review score. Prices and plans change; always check the official page before you pay.</p>
+        </article>
+        <article class="how-card">
+          <h3><span class="how-num">5</span> Our own products are kept apart</h3>
+          <p>Things we make ourselves sit in the <strong>House picks</strong> strip with a <em>House pick · Our own product</em> label, outside the independent list. We don't pretend they're neutral picks.</p>
+        </article>
+        <article class="how-card how-card-warn">
+          <h3><span class="how-num">6</span> Health &amp; safety note</h3>
+          <p>This site is for information only and is not medical advice. It doesn't diagnose, treat or cure ADHD. Nothing here replaces a doctor, therapist or coach. We don't list supplements, "cures" or anything claiming to diagnose or treat ADHD.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap submit" id="submit" aria-labelledby="submit-title">
+      <h2 id="submit-title">Submit a tool or get featured</h2>
+      <p class="section-sub">Built a planner, app, timer or printable that makes a hard ADHD day easier? Send it in.</p>
+      <div class="submit-grid">
+        <article class="submit-card">
+          <p class="submit-kicker">Free listing</p>
+          <h3>Submit for free</h3>
+          <ul>
+            <li>Reviewed within about 7 days</li>
+            <li>Link, one-line description, price checked against your public page</li>
+            <li>No link back required; a "Verified" badge is optional</li>
+            <li>Listed below any paid placements, never removed because someone paid</li>
+          </ul>
+          <p class="submit-note">The online form opens soon. For now, email your name, URL, one-line description and the price shown on your page — we'll take it from there.</p>
+          <a class="btn btn-primary" id="submitFreeBtn" href="mailto:seou0587@gmail.com?subject=Free%20listing%20submission%20%E2%80%94%20ADHD-Friendly%20Finds">Submit for free by email →</a>
+        </article>
+        <article class="submit-card submit-card-featured">
+          <p class="submit-kicker">Paid placement</p>
+          <h3>Featured — $19 / 12 months</h3>
+          <ul>
+            <li><strong>Featured:</strong> $19 for 12 months — your card in the labelled Featured strip at the top</li>
+            <li><strong>Spotlight:</strong> $39 for 12 months — Featured strip plus the top of its need categories</li>
+            <li>Always labelled <em>Featured (paid placement)</em> · live within 48 hours or a full refund</li>
+            <li>Payment never changes rankings or editorial review</li>
+          </ul>
+          <p class="submit-note">Self-serve checkout is coming soon with PayPal Business. Until then, email us to reserve a spot and we'll send a PayPal invoice and confirm the listing details first.</p>
+          <a class="btn btn-secondary" id="featuredInquiryBtn" href="mailto:seou0587@gmail.com?subject=Featured%20listing%20inquiry%20%E2%80%94%20ADHD-Friendly%20Finds">Ask about Featured (email) →</a>
+          <p class="fine-print">No payment is taken on this site yet. If your listing isn't live within 48 hours of payment, we refund in full. We don't accept supplements, cures or anything claiming to diagnose or treat ADHD.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap stay" aria-labelledby="stay-title">
+      <h2 id="stay-title">More from Seoyu Studio</h2>
+      <div class="stay-grid">
+        <a class="stay-card" href="https://seoyustudio.blogspot.com" rel="noopener">
+          <span class="stay-kicker">Blog</span>
+          <strong>Seoyu Studio Notes</strong>
+          <span>Calm routines, evening resets and ADHD-friendly home habits.</span>
+        </a>
+        <a class="stay-card" href="https://www.pinterest.com/seoyustudio" rel="noopener">
+          <span class="stay-kicker">Pinterest</span>
+          <strong>@seoyustudio</strong>
+          <span>Printable planners, trackers and cozy ideas.</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="wrap disclosure" id="disclosure" aria-labelledby="disclosure-title">
+      <h2 id="disclosure-title">Disclosure</h2>
+      <p id="disclosureText" class="disclosure-text">Some links on this site may be affiliate links, and they will always be labelled <strong>Affiliate link</strong>. Featured and Spotlight are paid placements and are labelled <strong>Featured (paid placement)</strong>. Payment never changes rankings or editorial review. Our own products carry the <strong>House pick · Our own product</strong> label. This site is for informational purposes only and is not medical advice — it does not diagnose, treat or cure ADHD, and never replaces care from a qualified professional.</p>
+      <ul class="disclosure-list">
+        <li><strong>Verified date:</strong> the date shown on each card means we opened the linked page on that date and checked the link, price and platform notes. It is not a quality rating, a review or a promise that a price won't change.</li>
+        <li><strong>Affiliate programs:</strong> a card may note "Affiliate program available". That means the maker publicly runs an affiliate program; it does not mean our link is one. Only links labelled <strong>Affiliate link</strong> earn us a commission.</li>
+        <li><strong>Paid placements:</strong> a Featured or Spotlight listing is paid. It is always labelled and sits in its own strip. If a paid listing isn't live within 48 hours of payment, we refund in full.</li>
+        <li><strong>House picks:</strong> products made by Seoyu Studio (including our Gumroad planners) are labelled and shown separately from the independent list.</li>
+        <li><strong>Accuracy:</strong> prices, plans and features change. Always confirm on the official page before you buy. Spotted something out of date? Email <a href="mailto:seou0587@gmail.com">seou0587@gmail.com</a>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>ADHD-Friendly Finds</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#find">Find tools</a>
+        <a href="#how">How this works</a>
+        <a href="#submit">Submit</a>
+        <a href="#disclosure">Disclosure</a>
+        <a href="mailto:seou0587@gmail.com">Contact</a>
+      </nav>
+      <p class="footer-note">For informational purposes only — not medical advice. © 2026 ADHD-Friendly Finds · updated <span id="footerUpdated">2026-12-22</span></p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
